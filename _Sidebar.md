@@ -5,4 +5,4 @@ Ivan is Wiki
 
 * General ROS Information 
    * <a href="https://github.com/purduerov/X13-Core/wiki/Installing-ROS">Installing ROS</a>
-   * <a href="https://github.com/purduerov/X13-Core/wiki/ROS---Publishers">Publishers</a> 
+   * <a href="https://github.com/purduerov/X13-Core/wiki/Publishers">Publishers</a> 
