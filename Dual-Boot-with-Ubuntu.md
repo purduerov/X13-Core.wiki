@@ -30,19 +30,25 @@ You will need a usb to put the Ubuntu iso onto. Then you will need to turn that 
 ### Automatic Partition Resizing vs Manual Partitioning
 Once you have successfully booted off the usb, you will find there are two main ways to instal Ubuntu. Manual Partitioning is more difficult but gives you precise control over how Ubuntu will be installed. Most articles recommend this over the Automatic Partition Resizing option. I personally was lazy and went with the Automatic Partition Resizing option. While I did not run into adverse affects, it might be better to manually allocate the ext4 /, swap and ext4 /home individually
 
-Now that you have created the partitions, just follow the rest of the install guide instructions and you should be good to go! Make sure to check out 
+Now that you have created the partitions, just follow the rest of the gui install guide instructions and you should be good to go! Make sure to check out the Quality of Life Wiki Page for a few qol changes you can make. 
 
 ## Windows
 The good news is the majority of people dual boot using windows so there are many helpful guides out there. Here are a few:
+
 [Foss Guide](https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/)
+
 [It'z Geek Guide](https://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/how-to-install-ubuntu-18-04-lts-bionic-beaver-on-uefi-and-legacy-bios-system.html)
 
 ## Mac
 I personally have not dual booted macs before but here are two potentially useful articles to follow:
+
 [Lifewire Article that give a good overview of the process](https://www.lifewire.com/dual-boot-linux-and-mac-os-4125733)
+
 [Linux Newbie Guide giving slightly more detail and also includes common problems/troubleshooting](https://linuxnewbieguide.org/how-to-install-linux-on-a-macintosh-computer/)
 
 ## Linux
 Well you probably already know what you are doing, but here are two helpful articles:
+
 [Quick overview on the proccess](https://www.garron.me/en/linux/dual-boot-two-linux-distributions-distros.html)
+
 [An example of how to install Ubuntu and Mint together](https://thelinuxuser.com/dual-boot-two-linux-distributions/)
