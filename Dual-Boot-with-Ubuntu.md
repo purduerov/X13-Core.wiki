@@ -30,7 +30,7 @@ You will need a usb to put the Ubuntu iso onto. Then you will need to turn that 
 ### Automatic Partition Resizing vs Manual Partitioning
 Once you have successfully booted off the usb, you will find there are two main ways to instal Ubuntu. Manual Partitioning is more difficult but gives you precise control over how Ubuntu will be installed. Most articles recommend this over the Automatic Partition Resizing option. I personally was lazy and went with the Automatic Partition Resizing option. While I did not run into adverse affects, it might be better to manually allocate the ext4 /, swap and ext4 /home individually
 
-Now that you have created the partitions, just follow the rest of the gui install guide instructions and you should be good to go! Make sure to check out the Quality of Life Wiki Page for a few qol changes you can make. 
+Now that you have created the partitions, just follow the rest of the gui install guide instructions and you should be good to go! Make sure to check out the [Quality of Life Wiki Page](https://github.com/purduerov/X13-Core/wiki/Quality-of-Life-Ubuntu-Improvements) for a few qol changes you can make. 
 
 ## Windows
 The good news is the majority of people dual boot using windows so there are many helpful guides out there. Here are a few:
