@@ -9,4 +9,4 @@ You can force Windows to use UTC instead, but you have to modify the registry. T
 When you initially setup grub, it will always by default to boot into Ubuntu. While Ubuntu _is_ so much better than Windows, it can get annoying. To instead boot into the previously loaded operating system, you can follow [these](https://ostechnix.com/configure-grub-2-boot-loader-settings-ubuntu-16-04/) instructions here. That article also explains how to do a bunch of fun other grub personalization as well if you're into that sort of thing.
 
 ## Use Proprietary Drivers
-In Ubuntu there is the option of using proprietary drivers.. I'll add more later
+In Ubuntu there is the option of using proprietary drivers. Proprietary drivers allow you better performance, lower temps, and allow for additional features. [This](https://itsfoss.com/install-additional-drivers-ubuntu/) article describes how to allow this in much better detail than I would ever be able to. 
