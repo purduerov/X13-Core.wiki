@@ -21,7 +21,7 @@ Back in the day all computers used BIOS (Basic Input/Output) with MBR (Master Bo
 
 Okay start reading here again.
 
-Whats should you care about? Well your installation process will differ slightly depending on whether you computer uses BIOS or UEFI. First, find out if your computer uses BIOS or UEFI. A helpful article to determine this can be found (here)[https://itsfoss.com/check-uefi-or-bios/]. The good news is most modern computers use UEFI but if you have an old computer, there is a chance it uses BIOS. Now put this knowledge in you back pocket as it will come in handy when creating a Live USB. 
+Whats should you care about? Well your installation process will differ slightly depending on whether you computer uses BIOS or UEFI. First, find out if your computer uses BIOS or UEFI. A helpful article to determine this can be found [here](https://itsfoss.com/check-uefi-or-bios/). The good news is most modern computers use UEFI but if you have an old computer, there is a chance it uses BIOS. Now put this knowledge in you back pocket as it will come in handy when creating a Live USB. 
 
 ### Live USB Recommendations
 You will need a usb to put the Ubuntu iso onto. Then you will need to turn that boring old usb into a live usb which will allow you to boot off of it. Two good options I have used in the past include the [Universal USB Installer](https://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) and [Rufus](https://rufus.ie/). It's very important to select that target system as the type you found out previously (BIOS vs UEFI) as this will ensure Ubuntu and Windows will use the same boot scheme, avoiding the possibility of CSM messing things up. Once you install Ubuntu locally on your hardrive, you will no longer need the usb.
