@@ -20,6 +20,7 @@ You can skip this little history blurb if you want to.
 Back in the day all computers used BIOS (Basic Input/Output) with MBR(Master Boot Record). However, during the mid 90's EFI(Extensible Firmware Interface) and later UEFI(Unified Extensible Firmware Interface) was developed to fix the shortcomings of BIOS. In conjunction, GPT(GUID Partition Table) was developed as a replacement for MBR. More info can be found in [this](https://fossbytes.com/uefi-bios-gpt-mbr-whats-difference/) article. In addition, UEFI comes with CSM (compatibility support module) that allows a UEFI to access BIOS type legacy systems. Some detailed issues that arrise from this can be found [here](http://www.rodsbooks.com/efi-bootloaders/csm-good-bad-ugly.html) but this is not important to the task at hand. 
 
 Okay start reading here again.
+
 Whats should you care about? Well your installation process will differ slightly depending on whether you computer uses BIOS or UEFI. First, find out if your computer uses BIOS or UEFI. A helpful article to determine this can be found (here)[https://itsfoss.com/check-uefi-or-bios/]. The good news is most modern computers use UEFI but if you have an old computer, there is a chance it uses BIOS. Now put this knowledge in you back pocket as it will come in handy when creating a Live USB. 
 
 ### Live USB Recommendations
