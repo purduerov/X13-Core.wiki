@@ -14,7 +14,7 @@ When I personally dual booted, I just followed guides that I found online. To be
 ### Backup
 Make sure you have a backup of your previous system in case something goes terrible wrong. It's very unlikely that something will go wrong but better safe than sorry.
 
-###UEFI vs Legacy 
+### UEFI vs Legacy 
 You can skip this little history blurb if you want to.
 Back in the day all computers used BIOS (Basic Input/Output) with MBR(Master Boot Record). However, during the mid 90's EFI(Extensible Firmware Interface) and later UEFI(Unified Extensible Firmware Interface) was developed to fix the shortcomings of BIOS. In conjunction, GPT(GUID Partition Table) was developed as a replacement for MBR. More info can be found in (this)[https://fossbytes.com/uefi-bios-gpt-mbr-whats-difference/] article. In addition, UEFI comes with CSM (compatibility support module) that allows a UEFI to access BIOS type legacy systems. Some detailed issues that arrise from this can be found (here)[http://www.rodsbooks.com/efi-bootloaders/csm-good-bad-ugly.html] but this is not important to the task at hand. 
 
