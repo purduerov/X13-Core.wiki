@@ -1,15 +1,15 @@
 # How to Dual Boot Ubuntu with your current operating system
 
-When I personally dual booted, I just followed some guides that I found online. To be honest, these guides are much more helpful and concise than I would be able to create, so I will just include the ones I found the most useful.
+When I personally dual booted, I just followed guides that I found online. To be honest, these guides are much more helpful and concise than I would be able to create, so I will include a quick overview of the process and then link the guides for each operating system down below.
 
 ### Table of Contents
-* Important Notes
-* Initial Operating System Specific Guides
+* Quick Overview
+* Operating System Specific Guides
     1. [Windows](#Windows)
     2. [Mac](#Mac)
     3. [Linux](#Linux)
  
-## Important Notes
+## Quick Overview
 
 ### Backup
 Make sure you have a backup of your previous system in case something goes terrible wrong. It's very unlikely that something will go wrong but better safe than sorry.
@@ -26,8 +26,9 @@ You will need a usb to put the Ubuntu iso onto. Then you will need to turn that 
 
 
 ### Automatic Partition Resizing vs Manual Partitioning
-Manual Partitioning is more difficult but gives you precise control over how Ubuntu will be installed. Most articles recommend this over the Automatic Partition Resizing option. I personally was lazy and went with the Automatic Partition Resizing option. While I did not run into adverse affects, it might be better to manually allocate the ext4 /, swap and ext4 /home individually
+Once you have successfully booted off the usb, you will find there are two main ways to instal Ubuntu. Manual Partitioning is more difficult but gives you precise control over how Ubuntu will be installed. Most articles recommend this over the Automatic Partition Resizing option. I personally was lazy and went with the Automatic Partition Resizing option. While I did not run into adverse affects, it might be better to manually allocate the ext4 /, swap and ext4 /home individually
 
+Now that you have created the partitions, just follow the rest of the install guide instructions and you should be good to go! Make sure to check out 
 
 ## Windows
 The good news is the majority of people dual boot using windows so there are many helpful guides out there. Here are a few:
